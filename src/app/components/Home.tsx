@@ -49,7 +49,10 @@ export default function Home() {
                   </Button>
                 </Link>
                 <Link to="/about">
-                  <Button size="lg" variant="outline" className="border-white text-black hover:bg-white/10">
+                  <Button
+                    size="lg"
+                    className="border border-white bg-white !text-black hover:bg-stone-100 hover:!text-black"
+                  >
                     Learn More
                   </Button>
                 </Link>
